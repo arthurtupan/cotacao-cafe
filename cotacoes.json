@@ -1,10 +1,17 @@
 {
-  "atualizado_em": "01/12/2026 08:29",
+  "atualizado_em": "02/12/2026 15:04",
   "mes": "Dezembro 2026",
   "mes_num": 12,
   "ano": 2026,
-  "media_dura": null,
-  "media_rio": null,
-  "media_conilon": null,
-  "cotacoes": []
+  "media_dura": 1528.0,
+  "media_rio": 1090.0,
+  "media_conilon": 822.0,
+  "cotacoes": [
+    {
+      "dia": 1,
+      "dura": 1528.0,
+      "rio": 1090.0,
+      "conilon": 822.0
+    }
+  ]
 }

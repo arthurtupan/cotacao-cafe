@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "21/12/2026 21:26",
+  "atualizado_em": "22/12/2026 19:58",
   "fonte": "yfinance / ICE NY (KC=F) · USD/BRL (BRL=X) · EUR/BRL (EURBRL=X)",
-  "usd_brl": 5.6761,
-  "usd_var": 0.0123,
-  "usd_min": 5.6585,
-  "usd_max": 5.6995,
-  "usd_hora": "21/12/2026",
-  "eur_brl": 6.0533,
-  "eur_var": -0.0184,
+  "usd_brl": 5.6423,
+  "usd_var": -0.0338,
+  "usd_min": 5.6372,
+  "usd_max": 5.6797,
+  "usd_hora": "22/12/2026",
+  "eur_brl": 6.0446,
+  "eur_var": -0.0087,
   "ny": {
-    "preco": 287.8,
-    "var_dia": -6.5,
-    "var_pct": -2.21,
-    "abertura": 278.05,
-    "maxima": 289.45,
-    "minima": 281.35,
-    "volume": 0,
+    "preco": 282.05,
+    "var_dia": -4.3,
+    "var_pct": -1.5,
+    "abertura": 277.7,
+    "maxima": 291.0,
+    "minima": 279.65,
+    "volume": 14279,
     "venc_prox": "Mai/27",
-    "ny_brl": 2161.0
+    "ny_brl": 2105.0
   },
   "b3": {
-    "preco": 1296.51,
+    "preco": 1263.04,
     "var_dia": null,
-    "var_pct": -2.21,
+    "var_pct": -1.5,
     "abertura": null,
     "maxima": null,
     "minima": null,
@@ -35,37 +35,37 @@
       "bolsa": "Estimativa",
       "tag": "b3",
       "venc": "—",
-      "preco": 1296.51,
+      "preco": 1263.04,
       "var_dia": null,
-      "var_pct": -2.21,
+      "var_pct": -1.5,
       "volume": null
     }
   ],
   "hist_labels": [
-    "11/12",
     "14/12",
     "15/12",
     "16/12",
     "17/12",
     "18/12",
-    "21/12"
+    "21/12",
+    "22/12"
   ],
   "hist_ny": [
-    277.2,
     278.7,
     280.7,
     281.0,
     289.1,
     294.3,
-    287.8
+    286.35,
+    282.05
   ],
   "hist_b3": [
-    1248.76,
-    1255.52,
-    1264.53,
-    1265.88,
-    1302.37,
-    1325.79,
-    1296.51
+    1248.04,
+    1257.0,
+    1258.34,
+    1294.61,
+    1317.9,
+    1282.3,
+    1263.04
   ]
 }
